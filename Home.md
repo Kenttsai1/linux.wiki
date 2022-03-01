@@ -8,6 +8,8 @@
 (change to super user) : su 
 
 What's the difference between "halt" and "poweroff"? A: same thing just different comments
+
+
 ```
 
 ## 虛擬機網路模型
