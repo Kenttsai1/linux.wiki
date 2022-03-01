@@ -46,6 +46,8 @@ SELINUX=disabled
 yum install httpd
 systemctl start httpd
 systemctl status httpd
+
+python -m
 ```
 
 
