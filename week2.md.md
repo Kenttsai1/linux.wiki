@@ -1,12 +1,8 @@
-##
-```
-本次上課下載putty winscp
-
-```
+## 本次上課下載putty winscp
 
 
 
-## terminal
+## Terminal
 ```
 # super user
 su
