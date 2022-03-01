@@ -1,6 +1,9 @@
 ## 本次上課下載putty winscp
 
+# MAC操作
 
+## Mac使用內建網路卡要另外去主機網路設定設定
+## 沒有winscp 還有filezilla !!!!
 
 ## Terminal
 ``` 
@@ -45,6 +48,4 @@ systemctl start httpd
 systemctl status httpd
 ```
 
-# MAC操作
-Mac使用內建網路卡要另外去主機網路設定設定
-沒有winscp 還有filezilla !!!!
+
