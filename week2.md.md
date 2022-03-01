@@ -3,7 +3,17 @@
 
 
 ## Terminal
-```
+``` 
+
+user@loaclhost~ $
+root@localhost~ #
+
+# 可以更改
+echo "hi" > 11.html 
+
+# 顯示檔案內容
+cat 11.html
+
 # super user
 su
 
@@ -28,4 +38,13 @@ systemctl enable firewalld // systemctl disable firewalld
 
 gedit /etc/selinux/config 基操
 SELINUX=disabled
+
+設網站
+yum install httpd
+systemctl start httpd
+systemctl status httpd
 ```
+
+# MAC操作
+Mac使用內建網路卡要另外去主機網路設定設定
+沒有winscp 還有filezilla !!!!
