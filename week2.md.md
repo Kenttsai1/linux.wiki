@@ -1,10 +1,15 @@
 ## 本次上課下載putty winscp
 ```
 弄基本操作
+
 架網站
+
 ipv6
+
 符號記一下
+
 user@loaclhost~ $
+
 root@localhost~ #
 ```
 # MAC操作
