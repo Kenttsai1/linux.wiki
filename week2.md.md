@@ -17,11 +17,13 @@ root@localhost~ #
 
 
 # MAC操作
+```
+# Mac使用內建網路卡要另外去主機網路設定設定
 
-## Mac使用內建網路卡要另外去主機網路設定設定
-## 沒有winscp 還有filezilla !!!!
 
+# 沒有winscp 還有filezilla !!!!
 
+```
 ## Terminal
 ``` 
 
