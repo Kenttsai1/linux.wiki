@@ -7,6 +7,14 @@
 uname -a
 uname -r
 
+# 顯示隱藏的檔案
+ls -a
+
+# 移除檔案
+rm 檔案
+
+
+
 # 變量替換(Variable Substitution)的代表符號 
 $
  
