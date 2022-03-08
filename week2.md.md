@@ -3,17 +3,20 @@
 弄基本操作
 架網站
 ipv6
+符號記一下
+user@loaclhost~ $
+root@localhost~ #
 ```
 # MAC操作
 
 ## Mac使用內建網路卡要另外去主機網路設定設定
 ## 沒有winscp 還有filezilla !!!!
 
+
 ## Terminal
 ``` 
 
-user@loaclhost~ $
-root@localhost~ #
+
 
 # 可以更改
 echo "hi" > 11.html 
@@ -43,10 +46,12 @@ systemctl status firewalld
 systemctl enable firewalld // systemctl disable firewalld 
 
 
-gedit /etc/selinux/config 基操
-SELINUX=disabled
+# 基操 
+gedit /etc/selinux/config 
+SELINUX=disabled (改檔案)
+#
 
-設網站
+# 設網站
 yum install httpd
 systemctl start httpd
 systemctl status httpd
