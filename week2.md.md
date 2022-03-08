@@ -12,6 +12,10 @@ user@loaclhost~ $
 
 root@localhost~ #
 ```
+
+## 要兩張網路卡NAT 和 HOSTONLY
+
+
 # MAC操作
 
 ## Mac使用內建網路卡要另外去主機網路設定設定
