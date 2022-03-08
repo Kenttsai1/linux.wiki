@@ -1,4 +1,4 @@
-# ninux
+# linux
 
 ## terminal
 ```
