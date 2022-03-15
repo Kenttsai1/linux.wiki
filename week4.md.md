@@ -12,3 +12,4 @@ ifconfig enp0s3 | grep netmask | awk '{print $2}'
 -c
 
 ```
+
