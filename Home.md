@@ -44,4 +44,4 @@ window ninux是平等的
 ```
 https://segmentfault.com/a/1190000018641361
 ```
-# [NEXT](https://github.com/Kenttsai1/linux/wiki/2.md)
+# [下一頁](https://github.com/Kenttsai1/linux/wiki/2.md)
