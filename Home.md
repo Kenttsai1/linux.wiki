@@ -1,6 +1,6 @@
 # linux
 
-## 實作的作業放在telegram
+## 實作的作業放在telegram，這邊偏向文字筆記
 
 ## terminal
 ```
