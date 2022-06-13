@@ -1,5 +1,7 @@
 # linux
 
+## 實作的作業放在telegram
+
 ## terminal
 ```
 # 關機的指令
